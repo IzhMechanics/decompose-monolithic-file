@@ -1,0 +1,49 @@
+{
+  "source": "vosk_gui.py",
+  "out_dir": "output",
+  "entrypoint": "vosk_gui.py",
+  "cli_module": "vosk_gui_cli.py",
+  "class": "VoiceRecorder",
+  "mixin_suffix": "Mixin",
+  "default_bucket": "settings",
+  "tail_start": 117,
+  "doc": {
+    "settings": "configuration constants and optional-dependency fallbacks",
+    "interface": "tkinter widgets, status labels and the hotkey wiring",
+    "recording": "start/stop of the background microphone listener",
+    "audio": "queue draining, recognition and task persistence",
+    "lifecycle": "object construction and clean shutdown"
+  },
+  "buckets": {
+    "settings": [
+      "HOTKEY",
+      "TASK_FILE",
+      "ENERGY_THRESHOLD",
+      "PAUSE_THRESHOLD"
+    ],
+    "interface": [
+      "setup_gui",
+      "setup_hotkey",
+      "toggle_recording"
+    ],
+    "recording": [
+      "start_recording",
+      "stop_recording"
+    ],
+    "audio": [
+      "process_audio",
+      "save_task"
+    ],
+    "lifecycle": [
+      "__init__",
+      "shutdown"
+    ]
+  },
+  "public_names": [
+    "HOTKEY",
+    "TASK_FILE",
+    "ENERGY_THRESHOLD",
+    "PAUSE_THRESHOLD",
+    "VoiceRecorder"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "base": "vosk_gui",
+  "source": "vosk_gui.py",
+  "out_dir": "output",
+  "header_end": 10,
+  "module_docstring": "",
+  "header_imports": [
+    "import os",
+    "import queue",
+    "import threading",
+    "import keyboard",
+    "import speech_recognition as sr",
+    "from vosk import Model, KaldiRecognizer",
+    "from tkinter import Tk, Label, Button, StringVar",
+    "from datetime import datetime"
+  ],
+  "classes": {
+    "VoiceRecorder": {
+      "lines": [
+        17,
+        116
+      ],
+      "docstring": ""
+    }
+  },
+  "tail": "if __name__ == \"__main__\":\n    root = Tk()\n    app = VoiceRecorder(root)\n    root.protocol(\"WM_DELETE_WINDOW\", app.shutdown)\n    root.mainloop()",
+  "buckets": {
+    "settings": {
+      "names": [
+        "HOTKEY",
+        "TASK_FILE",
+        "ENERGY_THRESHOLD",
+        "PAUSE_THRESHOLD"
+      ],
+      "mixin": null
+    },
+    "interface": {
+      "names": [],
+      "mixin": "InterfaceMixin"
+    },
+    "recording": {
+      "names": [],
+      "mixin": "RecordingMixin"
+    },
+    "audio": {
+      "names": [],
+      "mixin": "AudioMixin"
+    },
+    "lifecycle": {
+      "names": [],
+      "mixin": "LifecycleMixin"
+    }
+  }
+}
